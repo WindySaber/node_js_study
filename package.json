@@ -1,0 +1,28 @@
+{
+  "name": "node_js_study",
+  "version": "1.0.0",
+  "description": "a study of node.js",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/src/index.js",
+    "dev": "nodemon backend/src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WindySaber/node_js_study.git"
+  },
+  "author": "Windy",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/WindySaber/node_js_study/issues"
+  },
+  "homepage": "https://github.com/WindySaber/node_js_study#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.1",
+    "nodemon": "^3.1.11"
+  }
+}
